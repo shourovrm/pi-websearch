@@ -1,0 +1,24 @@
+{
+  "name": "pi-websearch",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "keywords": ["pi-package"],
+  "description": "Web search via Brave Search API — pi extension registering web_search tool",
+  "pi": {
+    "extensions": ["./extensions"]
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "jsdom": "^27.0.1",
+    "turndown": "^7.2.2",
+    "turndown-plugin-gfm": "^1.0.2"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  }
+}
